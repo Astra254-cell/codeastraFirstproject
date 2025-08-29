@@ -1,0 +1,19 @@
+body{
+    background-color:rebeccapurple ;
+}
+h1{
+    color: aquamarine;
+    text-align: left;
+    text-decoration: solid;
+}
+
+ul{
+    color:red;
+}
+.heading{
+    color: blue;
+
+}
+ a{
+    align-items: center;
+ }
